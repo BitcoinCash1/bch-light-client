@@ -4,7 +4,7 @@ A private Bitcoin Cash light client in Rust, with no index anywhere, and an Elec
 
 The client is an ordinary P2P peer of Bitcoin Cash nodes. It keeps the block headers, a copy of every block's compact filters, and a copy of the mempool from ordinary relay. To learn what a wallet's addresses, tokens or reusable payment addresses did, it matches them against its own filters, on every core, and downloads the whole blocks that match. No node is ever told which addresses, scripts, token categories, transactions or prefixes the wallet watches. No server keeps an index of anyone's addresses.
 
-[![CI](https://github.com/BitcoinCash1/bch-light-client/actions/workflows/ci.yml/badge.svg)](https://github.com/BitcoinCash1/bch-light-client/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+[![CI](https://github.com/BitcoinCash1/bch-light-client/actions/workflows/ci.yml/badge.svg)](https://github.com/BitcoinCash1/bch-light-client/actions/workflows/ci.yml) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ## Why
 
@@ -133,4 +133,4 @@ The crates are not on crates.io yet.
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Versions before 2026-12-20 were MIT. The test vectors under `bch-light-client/tests/data/` keep their own licences (libauth and Bitcoin Cash Node, both MIT).
